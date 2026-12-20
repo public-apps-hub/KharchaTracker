@@ -2,6 +2,8 @@
 
 Offline Android app for tracking expenses, income, and money given to or received from other people.
 
+Download `KharchaTracker-source-v1.0.zip` at the repo root for the complete project: full source, icons and resources, build and test scripts. Unpack it and run `build.sh` to produce the signed APK.
+
 ## Features
 
 - Record expenses and income with a date, amount, currency, and note.
@@ -10,16 +12,6 @@ Offline Android app for tracking expenses, income, and money given to or receive
 - Export a PDF statement with the entries and the per-person lending/borrowing summary.
 - Require the phone's own biometric or screen lock when the app opens, and after it has been in the background for one minute.
 - Store records locally on the device. The app has no Internet permission, account, or cloud sync.
-
-## Screenshots
-
-### Expense and income list
-
-![KharchaTracker main screen](docs/screenshots/kharcha-main.png)
-
-### Udhaar ledger
-
-![KharchaTracker udhaar ledger](docs/screenshots/kharcha-udhaar.png)
 
 ## Build
 
